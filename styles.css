@@ -1,0 +1,141 @@
+body { 
+    font-family: sans-serif; 
+    background-color: #f4f4f4; 
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+h1 {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    margin-bottom: 20px;
+}
+button:hover {
+    background-color: #2980b9;
+}
+.contenedor { 
+    display: flex; 
+    gap: 20px; 
+    flex-wrap: wrap; 
+    margin-top: 20px;
+}
+
+/* Estilos de las tarjetas */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 280px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-left: 5px solid #3498db;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+.card h3 { 
+    margin-top: 0; 
+    color: #2c3e50; 
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+.tipo { 
+    font-weight: bold; 
+    color: #555; 
+    font-size: 0.9em;
+    padding: 4px 10px;
+    border-radius: 4px;
+    background-color: #ecf0f1;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+.costo {
+    font-size: 1.1em;
+    color: #2c3e50;
+    margin: 15px 0;
+    font-weight: bold;
+}
+.costo span {
+    color: #27ae60;
+}
+.estado-container {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+/* Colores para el estado */
+.activo { 
+    color: green; 
+    font-weight: bold;
+    background-color: rgba(46, 204, 113, 0.1);
+    padding: 5px 10px;
+    border-radius: 4px;
+    display: inline-block;
+}
+.inactivo { 
+    color: #e74c3c; 
+    font-weight: bold;
+    background-color: rgba(231, 76, 60, 0.1);
+    padding: 5px 10px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* Estilos para diferentes tipos de servicios */
+.IaaS { border-left-color: #e74c3c; }
+.PaaS { border-left-color: #f39c12; }
+.SaaS { border-left-color: #9b59b6; }
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+    margin: 25px 0;
+}
+
+.estadisticas {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.estadistica-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.estadistica-valor {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #3498db;
+}
+
+.estadistica-label {
+    font-size: 0.9em;
+    color: #7f8c8d;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #7f8c8d;
+    font-size: 0.9em;
+}
